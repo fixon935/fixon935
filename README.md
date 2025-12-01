@@ -1,11 +1,10 @@
 <h1 align="center"><img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExeDYycjhyaXEwZTlwZTUyY25qdWhrbjJyamE0ZndwczR2d3J1YXh4OSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/M06D4VQgwKuqI/giphy.gif">
 </h1>
-<h2></h2>
 <h1 align="center">
     <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=25&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+there!+👋;+My+Name+is+Linh+;" />
 </h1>
 <h3 align="center"> I'm a third-year student in International Economics at FTU</h3>
-<img align="right" alt="Coding" width ="260" height="180" frameBorder="0"src="https://media2.giphy.com/media/2IudUHdI075HL02Pkk/giphy.gif?cid=6c09b952keetaio0akg0jfwqbo1zd3hn7tl8x5rj8qkv9p8n&ep=v1_gifs_search&rid=giphy.gif&ct=g">
+<img align="right" alt="Coding" width ="260" height="180" frameBorder="0"src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExYnlsdHpuN3Y1czA1dGJiMXIzZ2JocXhhMjQ2YjV3ZHIwd2hhdDlyYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/oIXXZElcVnVxz7ER8i/giphy.gif">
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=fixon935&label=Profile%20views&color=0e75b6&style=flat" alt="fixon935" /> </p>
 
@@ -41,4 +40,10 @@
 <div align=center>
     <p><img align="center" width=490 src="https://github-readme-streak-stats.herokuapp.com/?user=fixon935&" alt="fixon935" /></p>
   <br/>
+</div>
+<br>
+<div align="center">
+  <img height="150" src="https://media.tenor.com/2uyENR6pY1kAAAAC/cat-computer.gif" />
+  <br>
+  <sub>✨ Thanks for visiting my profile ✨</sub>
 </div>
